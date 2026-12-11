@@ -62,9 +62,9 @@ Un vieux laptop transformé en serveur : **Ubuntu Server 24.04**, **Docker**, **
 
 ---
 
-## 🎲 Hors du code
+##🏎️ À côté
 
-Muscu, montage de PC, et pas mal de jeux : Hollow Knight, Subnautica, Path of Exile 2, Valorant, Minecraft… et un faible pour les jeux de cartes (Riftbound en ce moment).
+J'aime la Formule 1 et les jeux vidéo.
 
 ---
 
