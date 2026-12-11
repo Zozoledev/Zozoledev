@@ -62,7 +62,7 @@ Un vieux laptop transformé en serveur : **Ubuntu Server 24.04**, **Docker**, **
 
 ---
 
-##🏎️ À côté
+## 🏎️ À côté
 
 J'aime la Formule 1 et les jeux vidéo.
 
