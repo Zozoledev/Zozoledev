@@ -19,7 +19,7 @@ Je vise un **master IA / cybersécurité**.
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
 
 Côté fondamentaux : **POO**, **programmation fonctionnelle**, **structures de données & algorithmes**, **conception de bases de données**, architecture **MVC**.
 
