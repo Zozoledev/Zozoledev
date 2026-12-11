@@ -1,4 +1,4 @@
-# Salut, moi c'est Enzo 👋
+# Salut 👋
 
 Étudiant en **Licence 3 Informatique** à l'**Université de Caen**. J'aime comprendre comment les choses marchent de l'intérieur, de l'algo de résolution d'un Rubik's cube au serveur qui tourne sur un vieux laptop dans mon coin.
 
@@ -73,7 +73,4 @@ J'aime la Formule 1 et les jeux vidéo.
 - 📧 Mail : `enzo.mottier.pro@gmail.com`
 - 🌐 Portfolio : *bientôt*
 
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Zozoledev&show_icons=true&theme=transparent)
-![Top langages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zozoledev&layout=compact&theme=transparent)
 
