@@ -42,9 +42,6 @@ Bibliothèque d'**IA symbolique en Java** appliquée au monde des blocs : CSP (b
 ### 🎮 Dezerter
 Jeu 2D sous **Unity** : beaucoup de travail sur l'UI Toolkit (mise en page USS, shaders CRT/scanlines avec Shader Graph, indicateurs directionnels).
 
-### 🌿 L-System
-Implémentation en **Java** d'un système de Lindenmayer, avec génération de diagrammes UML et analyse de complexité.
-
 > 💡 Mon **portfolio** est en construction, je mettrai le lien ici dès qu'il sera en ligne.
 
 ---
