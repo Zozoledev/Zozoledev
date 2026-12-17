@@ -42,7 +42,7 @@ Bibliothèque d'**IA symbolique en Java** appliquée au monde des blocs : CSP (b
 ### 🎮 Dezerter
 Jeu 2D sous **Unity** : beaucoup de travail sur l'UI Toolkit (mise en page USS, shaders CRT/scanlines avec Shader Graph, indicateurs directionnels).
 
-> 💡 Mon **portfolio** est en construction, je mettrai le lien ici dès qu'il sera en ligne.
+> 💡 [LIEN](https://zozoledev.github.io/portfolio/).
 
 ---
 
@@ -68,6 +68,6 @@ J'aime la Formule 1 et les jeux vidéo.
 ## 📫 Me contacter
 
 - 📧 Mail : `enzo.mottier.pro@gmail.com`
-- 🌐 Portfolio : *bientôt*
+- 🌐 Portfolio : [LIEN](https://zozoledev.github.io/portfolio/)
 
 
